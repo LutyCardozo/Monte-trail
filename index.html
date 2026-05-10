@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Monte Trail — Evento de trail running</title>
+  <meta name="description"
+    content="Landing promocional para Monte Trail, una carrera de trail running entre tierra, paisaje y comunidad." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Space+Grotesk:wght@500;700&display=swap"
+    rel="stylesheet">
+
+  <link rel="stylesheet" href="css/estilos.css" />
+  <link rel="stylesheet" href="css/projects.css" />
+</head>
+
+<body>
+  <header>
+    <nav class="nav-bar" aria-label="Navegación principal">
+      <a href="index.html" class="nav-logo" aria-label="Monte Trail inicio">
+        <span class="logo-mark">
+          <img src="/imgs/1x/monograma.png" alt="">
+
+        </span>
+      </a>
+
+      <button class="nav-toggle" aria-label="Abrir menú" aria-controls="site-menu" aria-expanded="false">
+        <span class="nav-toggle__bar" aria-hidden="true"></span>
+        <span class="nav-toggle__bar" aria-hidden="true"></span>
+        <span class="nav-toggle__bar" aria-hidden="true"></span>
+      </button>
+
+      <ul id="site-menu" class="nav-menu">
+        <li><a href="#recorrido">Recorrido</a></li>
+        <li><a href="#distancias">Distancias</a></li>
+        <li><a href="#experiencia">Experiencia</a></li>
+        <li><a href="#inscripcion">Inscripción</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section id="inicio" class="hero trail-hero">
+      <div class="hero-left">
+        <p class="hero-subtitulo">
+          <span class="rotator-wrap">
+            <span id="rotating-text" class="rotating-text">TRAIL RUNNING</span>
+          </span>
+        </p>
+        <p class="hero-subtitulo">MALDONADO · URUGUAY</p>
+        <h1 class="hero-title hero-title--brand" aria-label="Monte Trail">
+          <span class="brand-line brand-line--top">
+            <img src="imgs/1x/monograma.png" alt="" class="brand-m" aria-hidden="true" />
+            <span>onte</span>
+          </span>
+          <span class="brand-line brand-line--bottom">Trail<span class="dot">.</span></span>
+        </h1>
+        <p class="hero-lead">Una carrera entre tierra, paisaje y comunidad. Elegí tu distancia, prepará el cuerpo y vení
+          a vivir el recorrido.</p>
+
+        <div class="hero-cta">
+          <a href="#distancias" class="btn btn-primary projects-btn" aria-label="Ver distancias disponibles">Ver
+            distancias</a>
+          <a href="#inscripcion" class="btn btn-ghost projects-btn" aria-label="Ir a inscripción">Inscribirme</a>
+        </div>
+      </div>
+
+      <div class="hero-right hero-card" aria-label="Resumen del evento">
+        <div class="event-card">
+          <p class="event-card__eyebrow">Próxima edición</p>
+          <strong>18 OCT</strong>
+          <span>Sierras · Naturaleza · Senderos</span>
+        </div>
+        <img src="imgs/Evento gral.png" class="active" alt="Imagen principal del evento Monte Trail" />
+        <img src="imgs/corredores.png" alt="Corredores en sendero" />
+        <img src="imgs/arco llegada.png" alt="Llegada de carrera trail" />
+      </div>
+    </section>
+
+    <section class="stats-strip reveal" aria-label="Datos destacados del evento">
+      <article>
+        <span>3</span>
+        <p>distancias</p>
+      </article>
+      <article>
+        <span>650+</span>
+        <p>corredores</p>
+      </article>
+      <article>
+        <span>420 m</span>
+        <p>desnivel máximo</p>
+      </article>
+      <article>
+        <span>1</span>
+        <p>experiencia completa</p>
+      </article>
+    </section>
+
+    <section id="recorrido" class="route-section reveal" aria-labelledby="route-heading">
+      <div class="section-heading">
+        <p class="eyebrow">El recorrido</p>
+        <h2 id="route-heading">No se trata solo de correr. Se trata de atravesar el paisaje.</h2>
+        <p>Monte Trail combina tramos de tierra, senderos técnicos, subidas cortas, bajadas rápidas y una llegada
+          pensada para celebrar el esfuerzo de cada corredor.</p>
+      </div>
+
+      <div class="route-map">
+        <div class="route-line" aria-hidden="true"></div>
+        <article class="checkpoint reveal">
+          <span>01</span>
+          <h3>Largada</h3>
+          <p>Un punto de encuentro con música, activación previa y control de corredores.</p>
+        </article>
+        <article class="checkpoint reveal">
+          <span>02</span>
+          <h3>Primer ascenso</h3>
+          <p>El tramo donde empieza el desafío y se marca el ritmo de carrera.</p>
+        </article>
+        <article class="checkpoint reveal">
+          <span>03</span>
+          <h3>Sendero técnico</h3>
+          <p>Piedras, curvas y desniveles para conectar con el terreno.</p>
+        </article>
+        <article class="checkpoint reveal">
+          <span>04</span>
+          <h3>Hidratación</h3>
+          <p>Puntos de asistencia ubicados estratégicamente en el recorrido.</p>
+        </article>
+        <article class="checkpoint reveal">
+          <span>05</span>
+          <h3>Meta</h3>
+          <p>Llegada, medalla, recuperación y zona de comunidad.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="distancias" class="projects distances-section">
+      <div class="projects-header">
+        <div>
+          <p class="eyebrow">Elegí tu desafío</p>
+          <h2 class="projects-title">Distancias</h2>
+        </div>
+        <a href="#inscripcion" class="projects-btn">Inscribirme</a>
+      </div>
+
+      <div class="projects-carousel">
+        <button class="carousel-arrow left" aria-label="Anterior">‹</button>
+        <div class="projects-viewport">
+          <div class="projects-track">
+            <article class="project-card distance-card">
+              <a href="/recorrido-8k.html">
+                <div class="project-imgwrap image-placeholder">
+                  <img src="imgs/monte_trail_8k.png" alt="Distancia 8K iniciación" />
+                </div>
+                <div class="project-caption">
+                  <h3>8K Iniciación</h3>
+                  <p>Ideal para empezar en trail. Terreno amable y señalizado.</p>
+                </div>
+              </a>
+            </article>
+
+            <article class="project-card distance-card">
+              <a href="/recorrido-15k.html">
+                <div class="project-imgwrap image-placeholder">
+                  <img src="imgs/monte_trail_15k.png" alt="Distancia 15K aventura" />
+                </div>
+                <div class="project-caption">
+                  <h3>15K Aventura</h3>
+                  <p>Recorrido mixto con ascensos, senderos y ritmo sostenido.</p>
+                </div>
+              </a>
+            </article>
+
+            <article class="project-card distance-card">
+              <a href="/recorrido-25k.html">
+                <div class="project-imgwrap image-placeholder">
+                  <img src="imgs/monte_trail_25k.png" alt="Distancia 25K desafío" />
+                </div>
+                <div class="project-caption">
+                  <h3>25K Desafío</h3>
+                  <p>Para corredores con experiencia. Mayor desnivel y tramos técnicos.</p>
+                </div>
+              </a>
+            </article>
+
+            <article class="project-card distance-card">
+              <a href="/recorrido-kids.html">
+                <div class="project-imgwrap image-placeholder">
+                  <img src="imgs/monte_trail_kids_caminata.png" alt="Kids y caminata familiar" />
+                </div>
+                <div class="project-caption">
+                  <h3>Kids + Caminata</h3>
+                  <p>Una propuesta familiar para compartir el evento desde otro ritmo.</p>
+                </div>
+              </a>
+            </article>
+          </div>
+        </div>
+        <button class="carousel-arrow right" aria-label="Siguiente">›</button>
+      </div>
+    </section>
+
+    <section id="experiencia" class="experience-section reveal" aria-labelledby="experience-heading">
+      <div class="section-heading">
+        <p class="eyebrow">Más que una carrera</p>
+        <h2 id="experience-heading">Todo lo que pasa antes, durante y después de la meta.</h2>
+      </div>
+
+      <div class="experience-grid">
+        <article>
+          <h3>Kit del corredor</h3>
+          <p>Número, chip, remera oficial, hidratación y beneficios de marcas aliadas.</p>
+        </article>
+        <article>
+          <h3>Zona de llegada</h3>
+          <p>Música, foodtrucks, recuperación, premiación y espacio para acompañantes.</p>
+        </article>
+        <article>
+          <h3>Seguridad</h3>
+          <p>Señalización, asistencia médica, controles de paso y equipo en ruta.</p>
+        </article>
+        <article>
+          <h3>Comunidad</h3>
+          <p>Una experiencia pensada para corredores, familias, equipos y amantes del aire libre.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer id="inscripcion" class="footer-contact">
+    <div class="footer__inner">
+      <div class="footer__cta">
+        <p class="footer__eyebrow">¿Estás listo para la próxima largada?</p>
+        <h4 class="footer__title">CORRÉ<br>MONTE<br>TRAIL</h4>
+        <button class="footer__jump" aria-label="Ir al formulario">
+          <svg width="64" height="64" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M7 17l8-8M9 7h8v8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+          </svg>
+        </button>
+      </div>
+
+      <div class="footer__side">
+        <form name="inscripcion" method="POST" data-netlify="true" netlify-honeypot="bot-field" class="contact-form"
+          id="contact-form">
+          <input type="hidden" name="form-name" value="inscripcion" />
+          <p class="hidden"><label>No completar: <input name="bot-field" /></label></p>
+
+          <div class="field">
+            <label for="nombre">Nombre completo</label>
+            <input id="nombre" name="name" type="text" autocomplete="name" required />
+          </div>
+
+          <div class="field">
+            <label for="email">Correo electrónico</label>
+            <input id="email" name="email" type="email" inputmode="email" autocomplete="email" required />
+          </div>
+
+          <div class="field">
+            <label for="distancia">Distancia de interés</label>
+            <select id="distancia" name="distance" required>
+              <option value="">Seleccionar distancia</option>
+              <option value="8K Iniciación">8K Iniciación</option>
+              <option value="15K Aventura">15K Aventura</option>
+              <option value="25K Desafío">25K Desafío</option>
+              <option value="Kids + Caminata">Kids + Caminata</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label for="mensaje">Mensaje</label>
+            <textarea id="mensaje" name="message" rows="5"
+              placeholder="Consultas, equipo, talle de remera u otros datos"></textarea>
+          </div>
+
+          <button type="submit" class="btn-submit">Enviar consulta <span class="btn-submit__icon"
+              aria-hidden="true">↗</span></button>
+          <p id="form-status" class="form-status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </div>
+
+    <div class="footer__bottom">
+      <p>© <span id="year"></span> Monte Trail. Landing demo.</p>
+    </div>
+  </footer>
+
+  <a class="whatsapp-fab" href="https://wa.me/59800000000?text=Hola%20quiero%20informaci%C3%B3n%20sobre%20Monte%20Trail"
+    target="_blank" rel="noopener noreferrer" aria-label="Consultar por WhatsApp">
+    <span class="wa-icon">↗</span>
+  </a>
+
+  <script src="js/codigo.js"></script>
+</body>
+
+</html>
