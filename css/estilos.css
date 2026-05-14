@@ -387,7 +387,10 @@ header {
 .form-status { min-height: 20px; font-size: .95rem; color: var(--text-300); margin-top: 4px; }
 .footer__bottom { max-width: 1180px; margin: clamp(40px, 8vw, 90px) auto 0; padding-top: 16px; border-top: 1px solid rgba(20,20,15,.08); color: var(--text-300); font-size: .9rem; }
 
-.whatsapp-fab {
+.whatsapp-fab img { width: 28px; height: 28px; }
+
+.whatsapp-fab
+{
   position: fixed;
   right: clamp(14px, 2vw, 24px);
   bottom: calc(env(safe-area-inset-bottom, 0) + clamp(14px, 2vw, 24px));
@@ -400,8 +403,6 @@ header {
   border-radius: 50%;
   text-decoration: none;
   background: var(--accent);
-  color: #fff;
-  font-weight: 900;
   box-shadow: 0 8px 24px rgba(0,0,0,.22);
   transition: transform .2s ease;
 }
