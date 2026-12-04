@@ -7,7 +7,7 @@
 
  
            /* podés cambiar el acento */
-    --radius:16px;
+    --radius:5px;
     --space:clamp(16px, 2.2vw, 32px);
     --wrap: min(1200px, 92vw);
   
@@ -114,10 +114,12 @@
   .frame{
     border-radius: var(--radius);
     overflow: hidden;
-    background: #101010; border:1px solid var(--line);
+   ;
   }
   .frame img{ width:100%; height:auto; display:block; transform: translateZ(0) scale(1.002); transition: transform .7s ease; }
   .frame:hover img{ transform: scale(1.02) }
+
+  
   
   .frame--xl{ margin-bottom: var(--space); }
   
@@ -140,7 +142,7 @@
     grid-template-columns: repeat(3, 1fr);
   }
   .case-grid article{
-    background:#0f0f0f; border:1px solid var(--line); border-radius: var(--radius);
+    background:#0f0f0f; border:1px solid var(--line); ;
     padding: calc(var(--space)*1.1);
     color: white;
   }
@@ -176,102 +178,6 @@
     height: 100%;
   }
 
-  /* ===== NAV (oscuro, misma distribución que index) ===== */
-header { position: sticky; top: 12px; z-index: 50; }
-
-.nav-bar{
-  max-width: 1100px;
-  margin: 0 auto;
-  padding: 14px 22px;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  border-radius: 14px;
-}
-
-.nav-logo .logo-img{
-  width: 34px; height: 34px;  display:block; object-fit:contain;
-}
-
-.nav-menu{
-  list-style: none;
-  display: flex;
-  gap: 25px;
-}
-
-.nav-menu a{
-  text-decoration: none;
-  text-transform: uppercase;
-  letter-spacing: .08em;
-  font-size: .92rem;
-  color: var(--muted);
-  transition: color .2s ease, background-color .2s ease;
-}
-.nav-menu a:hover{ color: var(--text); }
-
-/* Hamburguesa */
-.nav-toggle{
-  display: none;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  width: 54px; height: 44px;
-  background: #0e0e0e;
-  border: 1px solid rgba(255,255,255,0.08);
-  border-radius: 50px;
-  cursor: pointer; gap: 7px;
-  box-shadow: 0 3px 12px rgba(0,0,0,0.18);
-  position: absolute; right: 22px; top: 50%;
-  transform: translateY(-50%);
-  transition: box-shadow .25s ease, transform .25s ease;
-}
-
-.nav-menu {
-  display: flex;
-  justify-content: center; /* centra horizontalmente */
-  align-items: center;
-  gap: 25px;
-  list-style: none;
-  margin: 0 auto;
-  padding: 0;
-  flex: 1;
-}
-.nav-toggle__bar{
-  width: 24px; height: 3.5px; border-radius: 999px;
-  background: var(--text);
-  transition: transform .25s ease, opacity .25s ease, background .25s ease;
-}
-.nav-toggle:hover{ box-shadow: 0 5px 18px rgba(0,0,0,0.28); transform: translateY(-50%) scale(1.05); }
-
-/* Mobile menu */
-@media (max-width: 900px){
-  .nav-toggle{ display: inline-flex; }
-  .nav-menu{
-    position: fixed; top: 64px; left: 0; right: 0;
-    display: grid; justify-items: center;
-    background: #0e0e0e;
-    padding: 20px;
-    border-top: 1px solid var(--line);
-    opacity: 0; transform: translateY(-16px);
-    pointer-events: none; visibility: hidden;
-    transition: all .25s ease;
-  }
-  .nav-open .nav-menu{
-    opacity: 1; transform: translateY(0);
-    pointer-events: auto; visibility: visible;
-  }
-  .nav-menu a{
-    padding: 10px 14px; border-radius: 10px;
-  }
-  .nav-menu a:hover{
-    background-color: #222; color: #fff;
-  }
-}
-
-/* Bloqueo de scroll cuando está abierto el menú (lo usa codigo.js) */
-.no-scroll{ overflow: hidden; }
-  
-  
   /* Parallax (se maneja desde JS con .parallax img) */
 
   /* ===========================

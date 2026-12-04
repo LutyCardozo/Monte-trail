@@ -15,16 +15,16 @@
     rel="stylesheet">
 
   <link rel="stylesheet" href="css/estilos.css" />
+  <link rel="stylesheet" href="css/navegacion.css" />
   <link rel="stylesheet" href="css/projects.css" />
 </head>
 
 <body>
-  <header>
+  <header class="home-header">
     <nav class="nav-bar" aria-label="Navegación principal">
       <a href="index.html" class="nav-logo" aria-label="Monte Trail inicio">
         <span class="logo-mark">
-          <img src="/imgs/1x/monograma.png" alt="">
-
+          <img src="imgs/1x/monograma.png" alt="" />
         </span>
       </a>
 
@@ -44,40 +44,29 @@
   </header>
 
   <main>
-    <section id="inicio" class="hero trail-hero">
-      <div class="hero-left">
+    <section id="inicio" class="video-hero" aria-labelledby="hero-title">
+      <video class="video-hero__video" autoplay muted loop playsinline poster="imgs/video-tupambae.jpg"
+        aria-hidden="true">
+        <source src="imgs/video-tupambae.mp4" type="video/mp4" />
+      </video>
+
+      <div class="video-hero__content">
         <p class="hero-subtitulo">
           <span class="rotator-wrap">
             <span id="rotating-text" class="rotating-text">TRAIL RUNNING</span>
           </span>
         </p>
-        <p class="hero-subtitulo">MALDONADO · URUGUAY</p>
-        <h1 class="hero-title hero-title--brand" aria-label="Monte Trail">
+        <h1 id="hero-title" class="hero-title" aria-label="Monte Trail">
           <span class="brand-line brand-line--top">
             <img src="imgs/1x/monograma.png" alt="" class="brand-m" aria-hidden="true" />
             <span>onte</span>
           </span>
           <span class="brand-line brand-line--bottom">Trail<span class="dot">.</span></span>
         </h1>
-        <p class="hero-lead">Una carrera entre tierra, paisaje y comunidad. Elegí tu distancia, prepará el cuerpo y vení
-          a vivir el recorrido.</p>
-
         <div class="hero-cta">
-          <a href="#distancias" class="btn btn-primary projects-btn" aria-label="Ver distancias disponibles">Ver
-            distancias</a>
-          <a href="#inscripcion" class="btn btn-ghost projects-btn" aria-label="Ir a inscripción">Inscribirme</a>
+          <a href="#distancias" class="btn btn-primary" aria-label="Ver distancias disponibles">Ver distancias</a>
+          <a href="#inscripcion" class="btn btn-ghost" aria-label="Ir a inscripción">Inscribirme</a>
         </div>
-      </div>
-
-      <div class="hero-right hero-card" aria-label="Resumen del evento">
-        <div class="event-card">
-          <p class="event-card__eyebrow">Próxima edición</p>
-          <strong>18 OCT</strong>
-          <span>Sierras · Naturaleza · Senderos</span>
-        </div>
-        <img src="imgs/Evento gral.png" class="active" alt="Imagen principal del evento Monte Trail" />
-        <img src="imgs/corredores.png" alt="Corredores en sendero" />
-        <img src="imgs/arco llegada.png" alt="Llegada de carrera trail" />
       </div>
     </section>
 
@@ -102,7 +91,7 @@
 
     <section id="recorrido" class="route-section reveal" aria-labelledby="route-heading">
       <div class="section-heading">
-        <p class="eyebrow">El recorrido</p>
+        <p class="eyebrow">Diferentes recorridos</p>
         <h2 id="route-heading">Conecta con la Naturaleza</h2>
         <p>Monte Trail combina tramos de tierra, senderos técnicos, subidas cortas, bajadas rápidas y una llegada
           pensada para celebrar el esfuerzo de cada corredor.</p>
@@ -138,6 +127,7 @@
       </div>
     </section>
 
+    <div id="projects" aria-hidden="true"></div>
     <section id="distancias" class="projects distances-section">
       <div class="projects-header">
         <div>
@@ -154,7 +144,7 @@
             <article class="project-card distance-card">
               <a href="/recorrido-8k.html">
                 <div class="project-imgwrap image-placeholder">
-                  <img src="imgs/monte_trail_8k.png" alt="Distancia 8K iniciación" />
+                  <img src="imgs/distancias/recorrido-8ksintexto.png" alt="Distancia 8K iniciación" />
                 </div>
                 <div class="project-caption">
                   <h3>8K Iniciación</h3>
@@ -166,7 +156,7 @@
             <article class="project-card distance-card">
               <a href="/recorrido-15k.html">
                 <div class="project-imgwrap image-placeholder">
-                  <img src="imgs/monte_trail_15k.png" alt="Distancia 15K aventura" />
+                  <img src="imgs/distancias/recorrido-15ksintexto.png" alt="Distancia 15K aventura" />
                 </div>
                 <div class="project-caption">
                   <h3>15K Aventura</h3>
@@ -178,7 +168,7 @@
             <article class="project-card distance-card">
               <a href="/recorrido-25k.html">
                 <div class="project-imgwrap image-placeholder">
-                  <img src="imgs/monte_trail_25k.png" alt="Distancia 25K desafío" />
+                  <img src="imgs/distancias/recorrido-25ksintexto.png" alt="Distancia 25K desafío" />
                 </div>
                 <div class="project-caption">
                   <h3>25K Desafío</h3>
@@ -190,7 +180,7 @@
             <article class="project-card distance-card">
               <a href="/recorrido-kids.html">
                 <div class="project-imgwrap image-placeholder">
-                  <img src="imgs/monte_trail_kids_caminata.png" alt="Kids y caminata familiar" />
+                  <img src="imgs/distancias/recorrido-kidssintexto.png" alt="Kids y caminata familiar" />
                 </div>
                 <div class="project-caption">
                   <h3>Kids + Caminata</h3>
@@ -231,6 +221,7 @@
     </section>
   </main>
 
+  <div id="contacto" aria-hidden="true"></div>
   <footer id="inscripcion" class="footer-contact">
     <div class="footer__inner">
       <div class="footer__cta">

@@ -125,29 +125,6 @@ document.addEventListener("DOMContentLoaded", () => {
 });
 
 // =============================
-// Rotación de imágenes del hero
-// =============================
-document.addEventListener("DOMContentLoaded", () => {
-  const box = document.querySelector(".hero-right");
-  if (!box) return;
-
-  const imgs = Array.from(box.querySelectorAll("img"));
-  if (imgs.length <= 1) return;
-
-  let i = imgs.findIndex((img) => img.classList.contains("active"));
-  if (i < 0) {
-    i = 0;
-    imgs[0].classList.add("active");
-  }
-
-  setInterval(() => {
-    imgs[i].classList.remove("active");
-    i = (i + 1) % imgs.length;
-    imgs[i].classList.add("active");
-  }, 3000);
-});
-
-// =============================
 // Carrusel de distancias
 // =============================
 document.addEventListener("DOMContentLoaded", () => {
