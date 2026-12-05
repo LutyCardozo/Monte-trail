@@ -106,7 +106,7 @@ body{
 .route-meta .v{
   display:block;
   margin-top:6px;
-  font-family:"Space Grotesk", Inter, sans-serif;
+  font-family:"Geist", sans-serif;
   font-size:clamp(1.25rem,2.6vw,2rem);
   line-height:1;
   color:var(--route-color);
@@ -155,7 +155,7 @@ body{
 
 .route-detail-card h3{
   margin:0 0 10px;
-  font-size:1.05rem;
+  font-size:1.5rem;
 }
 
 .route-detail-card p,
